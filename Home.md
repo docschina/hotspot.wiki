@@ -2,4 +2,4 @@ Hello，你好呀！欢迎欢迎～ 👏🏻 👏🏻
 
 感谢你关注由印记中文团队发起的 hotspot 项目，本项目将持续关注前端领域相关技术的更新迭代，为你带来最新的热点资讯以及相关解读！🎉🎉
 
-如果你想参与到本项目，请仔细阅读 [合作流程](https://github.com/docschina/hotspot/wiki/%E5%90%88%E4%BD%9C%E8%AF%B4%E6%98%8E)。
+如果你想参与到本项目，请仔细阅读 [合作流程](https://github.com/docschina/hotspot/wiki/%E5%90%88%E4%BD%9C%E6%B5%81%E7%A8%8B)。
